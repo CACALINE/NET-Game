@@ -1,0 +1,1 @@
+/usr/bin/cc -std=c99 -Wall -g -rdynamic CMakeFiles/game_test_cyguillot.dir/game_test_cyguillot.c.o -o game_test_cyguillot  libgame.a

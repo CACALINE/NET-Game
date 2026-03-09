@@ -1,0 +1,1 @@
+/usr/bin/cc -std=c99 -Wall -g -rdynamic CMakeFiles/game_test_claumay.dir/game_test_claumay.c.o -o game_test_claumay  libgame.a
